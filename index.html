@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Open Marga Crow V15 · Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+    <div class="crow-loader"><i class="fas fa-crow"></i></div>
+    <div style="font-weight:300;letter-spacing:4px;color:#aaa;margin-top:10px;">CROW V15</div>
+    <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- AURORA -->
+<div class="aurora"><span></span><span></span><span></span></div>
+
+<!-- PARTICLES -->
+<div id="particles"></div>
+
+<!-- CURSOR -->
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- TOAST -->
+<div id="toast" style="position:fixed;bottom:120px;left:50%;transform:translateX(-50%);background:rgba(22,22,22,0.8);backdrop-filter:blur(16px);padding:12px 28px;border-radius:60px;border:1px solid #FFD700;color:#fff;font-weight:500;opacity:0;transition:0.4s;z-index:9999;pointer-events:none;display:flex;align-items:center;gap:12px;"><i class="fas fa-check-circle" style="color:#FFD700;"></i> <span id="toastMsg">Berhasil!</span></div>
+
+<div class="container">
+
+    <!-- HERO -->
+    <section class="hero reveal">
+        <div class="logo-crow"><i class="fas fa-crow"></i></div>
+        <h1>OPEN MARGA CROW V15</h1>
+        <p>Komunitas Eksklusif · Berani &amp; Elegan</p>
+        <div class="btn-group" style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;">
+            <button class="btn btn-primary ripple-btn" onclick="document.getElementById('formSection').scrollIntoView({behavior:'smooth'})"><i class="fas fa-user-plus"></i> Daftar Sekarang</button>
+            <button class="btn btn-secondary ripple-btn" onclick="document.getElementById('adminSection').scrollIntoView({behavior:'smooth'})"><i class="fas fa-headset"></i> Contact Admin</button>
+        </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <div class="countdown-wrap reveal" id="countdown">
+        <div class="cd-item"><div class="num" id="cdDays">00</div><div class="label">Hari</div></div>
+        <div class="cd-item"><div class="num" id="cdHours">00</div><div class="label">Jam</div></div>
+        <div class="cd-item"><div class="num" id="cdMinutes">00</div><div class="label">Menit</div></div>
+        <div class="cd-item"><div class="num" id="cdSeconds">00</div><div class="label">Detik</div></div>
+    </div>
+
+    <!-- FORM PENDAFTARAN -->
+    <section id="formSection" class="reveal">
+        <h2 style="font-size:2rem;font-weight:600;margin:30px 0 16px;border-left:6px solid #FFD700;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-pen-alt" style="color:#FFD700;margin-right:14px;"></i> Formulir Pendaftaran</h2>
+        <div class="form-card glass">
+            <form id="registerForm">
+                <div class="field"><label>Nama Lengkap</label><input type="text" id="fullName" placeholder="Nama lengkap..." required></div>
+                <div class="field"><label>Nama Panggilan</label><input type="text" id="nickName" placeholder="Nama panggilan..." required></div>
+                <div class="field"><label>Umur</label><input type="number" id="age" placeholder="Umur..." required></div>
+                <div class="field"><label>Kota</label><input type="text" id="city" placeholder="Kota asal..." required></div>
+                <div class="field"><label>Alasan ingin bergabung</label><textarea id="reason" placeholder="Ceritakan alasanmu..." required></textarea></div>
+                <div class="field"><label>Pengalaman organisasi (opsional)</label><textarea id="experience" placeholder="Pengalamanmu..."></textarea></div>
+                <button type="submit" class="btn btn-primary ripple-btn" style="width:100%;justify-content:center;"><i class="fab fa-whatsapp"></i> Daftar Sekarang</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- STATISTIK -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #00D4FF;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-chart-pie" style="color:#00D4FF;margin-right:14px;"></i> Statistik</h2>
+    <div class="stats-grid">
+        <div class="stat-item reveal"><div class="number" data-count="500">0</div><div class="label">+ Anggota Aktif</div></div>
+        <div class="stat-item reveal"><div class="number" data-count="20">0</div><div class="label">+ Regional</div></div>
+        <div class="stat-item reveal"><div class="number" data-count="1000">0</div><div class="label">+ Pendaftaran</div></div>
+        <div class="stat-item reveal"><div class="number" data-count="24">0</div><div class="label">/7 Admin Online</div></div>
+    </div>
+
+    <!-- STRUKTUR KOMUNITAS -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #FFD700;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-sitemap" style="color:#FFD700;margin-right:14px;"></i> Struktur Komunitas</h2>
+    <div class="structure-grid">
+        <div class="struct-card reveal"><i class="fas fa-crown"></i><h4>Founder</h4></div>
+        <div class="struct-card reveal"><i class="fas fa-flag"></i><h4>Leader</h4></div>
+        <div class="struct-card reveal"><i class="fas fa-handshake"></i><h4>Co-Leader</h4></div>
+        <div class="struct-card reveal"><i class="fas fa-user-tie"></i><h4>Moderator</h4></div>
+        <div class="struct-card reveal"><i class="fas fa-users"></i><h4>Member</h4></div>
+    </div>
+
+    <!-- VISI MISI -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #00D4FF;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-bullseye" style="color:#00D4FF;margin-right:14px;"></i> Visi &amp; Misi</h2>
+    <div class="timeline reveal">
+        <div class="tl-item"><div class="icon"><i class="fas fa-eye"></i></div><div><strong style="color:#FFD700;">Visi</strong><br>Menjadi komunitas digital terdepan yang menginspirasi dan memberdayakan anggotanya.</div></div>
+        <div class="tl-item"><div class="icon"><i class="fas fa-flag-checkered"></i></div><div><strong style="color:#00D4FF;">Misi</strong><br>1. Membangun jaringan solid antar anggota.<br>2. Mendorong kreativitas dan inovasi.<br>3. Menjaga integritas dan sportivitas.</div></div>
+    </div>
+
+    <!-- RULES -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #FFD700;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-gavel" style="color:#FFD700;margin-right:14px;"></i> Rules</h2>
+    <div class="rules-grid">
+        <div class="rule-item reveal"><i class="fas fa-handshake"></i> Hormati seluruh anggota</div>
+        <div class="rule-item reveal"><i class="fas fa-smile"></i> Tidak toxic</div>
+        <div class="rule-item reveal"><i class="fas fa-ban"></i> Tidak menyebarkan konflik</div>
+        <div class="rule-item reveal"><i class="fas fa-shield-alt"></i> Menjaga nama baik Crow V15</div>
+        <div class="rule-item reveal"><i class="fas fa-users"></i> Aktif dalam komunitas</div>
+    </div>
+
+    <!-- TAHAPAN BERGABUNG -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #00D4FF;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-road" style="color:#00D4FF;margin-right:14px;"></i> Tahapan Bergabung</h2>
+    <div class="join-steps reveal">
+        <div class="step"><div class="circle">1</div><span>Isi Form</span></div>
+        <div class="step"><i class="fas fa-arrow-down" style="color:#FFD700;font-size:1.6rem;"></i></div>
+        <div class="step"><div class="circle">2</div><span>Hubungi Admin</span></div>
+        <div class="step"><i class="fas fa-arrow-down" style="color:#FFD700;font-size:1.6rem;"></i></div>
+        <div class="step"><div class="circle">3</div><span>Verifikasi Data</span></div>
+        <div class="step"><i class="fas fa-arrow-down" style="color:#FFD700;font-size:1.6rem;"></i></div>
+        <div class="step"><div class="circle">4</div><span>Masuk Grup</span></div>
+        <div class="step"><i class="fas fa-arrow-down" style="color:#FFD700;font-size:1.6rem;"></i></div>
+        <div class="step"><div class="circle">5</div><span>Resmi Anggota</span></div>
+    </div>
+
+    <!-- GALERI - 1 gambar utama foto grup Marga Crow V15 (panjang) -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #FFD700;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-users" style="color:#FFD700;margin-right:14px;"></i> Galeri · Foto Grup Marga</h2>
+    <div class="gallery-main reveal">
+        <div class="gallery-item-main" onclick="showToast('📸 Foto Grup Marga Crow V15 · CN CV15')">
+            <img src="https://b.top4top.io/p_3853et0mk1.jpg" alt="Foto Grup Marga Crow V15" style="width:100%;height:auto;">
+            <div class="overlay">
+                <i class="fas fa-search-plus"></i>
+                <span>CN CV15 · Marga Crow</span>
+            </div>
+            <div class="badge"><i class="fas fa-crow" style="margin-right:8px;"></i> CROW V15</div>
+        </div>
+    </div>
+
+    <!-- TESTIMONI -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #FFD700;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-star" style="color:#FFD700;margin-right:14px;"></i> Testimoni</h2>
+    <div class="testi-slider reveal">
+        <div class="testi-track" id="testiTrack">
+            <div class="testi-item"><div class="stars">★★★★★</div><p>"Komunitas solid, admin ramah!"</p></div>
+            <div class="testi-item"><div class="stars">★★★★★</div><p>"Proses cepat, langsung dapat teman baru."</p></div>
+            <div class="testi-item"><div class="stars">★★★★★</div><p>"Crow V15 benar-benar berkelas."</p></div>
+            <div class="testi-item"><div class="stars">★★★★★</div><p>"Saya bangga menjadi bagian dari Crow."</p></div>
+        </div>
+    </div>
+
+    <!-- FAQ -->
+    <h2 class="reveal" style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #00D4FF;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-question-circle" style="color:#00D4FF;margin-right:14px;"></i> FAQ</h2>
+    <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Apakah gratis? <i class="fas fa-chevron-down"></i></div><div class="faq-answer">Ya, pendaftaran gratis tanpa biaya.</div></div>
+    <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Berapa lama proses? <i class="fas fa-chevron-down"></i></div><div class="faq-answer">Proses verifikasi 1x24 jam setelah formulir diterima.</div></div>
+    <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Bagaimana jika ditolak? <i class="fas fa-chevron-down"></i></div><div class="faq-answer">Kami akan memberikan alasan dan kesempatan untuk melengkapi data.</div></div>
+    <div class="faq-item reveal"><div class="faq-question" onclick="toggleFaq(this)">Apa keuntungan bergabung? <i class="fas fa-chevron-down"></i></div><div class="faq-answer">Jaringan luas, event eksklusif, dan dukungan penuh dari komunitas.</div></div>
+
+    <!-- CONTACT ADMIN -->
+    <section id="adminSection" class="reveal">
+        <h2 style="font-size:2rem;font-weight:600;margin:40px 0 16px;border-left:6px solid #FFD700;padding-left:20px;background:linear-gradient(135deg,#fff,#aaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;"><i class="fas fa-address-card" style="color:#FFD700;margin-right:14px;"></i> Contact Admin</h2>
+        <div class="admin-card glass">
+            <div class="avatar"><i class="fas fa-user-shield"></i></div>
+            <div class="info"><h4>Admin Crow V15</h4><div class="status">Online</div></div>
+            <a href="https://wa.me/6282121096322?text=Halo%20Admin%20Crow%20V15,%20saya%20ingin%20bergabung%20ke%20Marga%20Crow%20V15." target="_blank" class="btn btn-primary" style="text-decoration:none;"><i class="fab fa-whatsapp"></i> Chat WhatsApp</a>
+        </div>
+    </section>
+
+    <div class="footer">© 2026 Open Marga Crow V15 · CN CV15</div>
+</div>
+
+<!-- FLOATING BUTTONS -->
+<button class="float-btn" onclick="window.open('https://wa.me/6282121096322?text=Halo%20Admin%20Crow%20V15,%20saya%20ingin%20bergabung%20ke%20Marga%20Crow%20V15.','_blank')"><i class="fab fa-whatsapp"></i></button>
+<button class="music-toggle" id="musicToggle" onclick="toggleMusic()"><i class="fas fa-volume-mute"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
